@@ -1,0 +1,6 @@
+{
+  "name": "3D Brick Cube Puzzle",
+  "description": "Interactive 3D puzzle model of interlocking bricks with dimensions 2.5 x 5 x 10 inches, featuring manual design customization, real-time 3D positioning, custom dimensions, slide-out animations, and JSON import/export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
