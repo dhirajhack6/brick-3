@@ -2,6 +2,30 @@ import { LayerColorTheme } from '../types';
 
 export const COLOR_THEMES: LayerColorTheme[] = [
   {
+    id: 'authentic-toy',
+    name: 'Authentic Toy Blocks (Original)',
+    description: 'The classic vibrant colors of the physical brick puzzle blocks.',
+    layerColors: {
+      1: '#f97316',
+      2: '#a855f7',
+      3: '#3b82f6',
+      4: '#14b8a6',
+      5: '#eab308',
+    },
+    specialColors: {
+      'brick-a': '#84cc16', // Lime Green
+      'brick-b': '#8b5cf6', // Purple
+      'brick-c': '#22c55e', // Kelly Green
+      'brick-d': '#f97316', // Orange
+      'brick-e': '#ef4444', // Red
+      'brick-f': '#eab308', // Yellow
+      'brick-g': '#ec4899', // Pink
+      'brick-h': '#0d9488', // Dark Teal
+      'brick-i': '#06b6d4', // Teal/Cyan
+      'brick-j': '#facc15', // Yellow/Gold
+    }
+  },
+  {
     id: 'layer-spectrum',
     name: 'Layer Spectrum (Multi-Color)',
     description: 'Each layer is highlighted with a distinct vibrant architectural hue.',
